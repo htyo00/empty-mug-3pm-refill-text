@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.output/
+output/
+out/
+out2/
+node_modules/
+.DS_Store
+*.tar.gz
+transcripts*.tar.gz
